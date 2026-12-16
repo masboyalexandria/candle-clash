@@ -51,7 +51,7 @@ a{color:#7dd3fc}.small{font-size:12px;color:#93a0bd;line-height:1.5}.win{color:#
   Program: <a href="https://explorer.solana.com/address/CgzSumu5hJu5AEuPESKpEekawhw2GfHZ3z4VbyTahEuB?cluster=devnet">CgzSumu5…TahEuB</a><br>
   ER delegate tx: <a href="https://explorer.solana.com/tx/64zTFm9sSBuCSYVEyMkSxfJcWub4j9UsrviWAaELu3Xp8SUwBjnSyyJwTTkQZUANyKWLrswB6CH43iH2w8eqPPoz?cluster=devnet">64zTFm9s…eqPPoz</a><br>
   Lifecycle proven 15 Dec: initialize → delegate → 3× increment in ER → commit → 2× increment → commit+undelegate (count 5 back on base layer).<br><br>
-  <b>Honest status:</b> price feed above is read live from the MagicBlock ER oracle account. Round card (asset/bonus) is dealt locally in this demo build while the VRF request→callback instruction is being integrated into the program; bets here are play-money demo, not yet ER transactions.
+  <b>Honest status:</b> price feed above is read live from the MagicBlock ER oracle account. VRF dealing is live on-chain: create_round → vrf_callback dealt ETH, −50 bps strike, 1.5× bonus (round PDA EUEzTQpn…ftPVK, callback 2 slots after request). This demo still deals its playable card locally and bets are play-money, not yet ER transactions — wiring the demo to the Round PDA + ER bets is next.
   </div>
  </div>
 </aside></main>
